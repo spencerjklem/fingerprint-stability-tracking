@@ -41,7 +41,6 @@
   </form>
 
   <script type="module">
-    // Change the version here (v4 or v5) once you've decided.
     import FingerprintJS from 'https://openfpcdn.io/fingerprintjs/v4';
 
     const status = document.getElementById('status');
